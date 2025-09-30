@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Face-Aware Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/face-api.js"></script>
+</head>
+<body>
+  <div class="container" id="home">
+    <h1>Welcome to Online Quiz</h1>
+    <button onclick="startQuiz()">Start Quiz</button>
+  </div>
+
+  <div class="container hide" id="quiz">
+    <video id="camera" autoplay muted class="hide"></video>
+    <div id="question">Question text</div>
+    <div id="options"></div>
+    <button id="nextBtn" onclick="nextQuestion()" class="hide">Next</button>
+  </div>
+
+  <div class="container hide" id="result">
+    <h2>Your Result</h2>
+    <p id="score"></p>
+    <button onclick="restartQuiz()">Play Again</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

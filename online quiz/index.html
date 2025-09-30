@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Exam / Quiz Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container" id="home">
+    <h1>Welcome to Online Quiz</h1>
+    <button onclick="startQuiz()">Start Quiz</button>
+  </div>
+
+  <div class="container quiz-box hide" id="quiz">
+    <div id="question">Question text</div>
+    <div id="options"></div>
+    <button onclick="nextQuestion()">Next</button>
+  </div>
+
+  <div class="container hide" id="result">
+    <h2>Your Result</h2>
+    <p id="score"></p>
+    <button onclick="restartQuiz()">Play Again</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

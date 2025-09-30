@@ -1,0 +1,134 @@
+/* Reset + Basics */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #e4dfdf;
+  
+  color: #1b1212;
+  line-height: 1.5;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 10%;
+  background: #fff;
+  border-bottom: 10px dotted #ddd;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  background: #0a66c2;
+  color: #fff;
+  font-weight: bold;
+  font-size: 55px;
+  border-radius: 50%;
+  padding: 2px 6px;
+  /*display:inline-block;*/
+  margin-right: 6px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  color: #0a66c2;
+  text-decoration: none;
+}
+
+.nav a {
+  margin: 0 12px;
+  color: #444;
+  text-decoration: none;
+}
+
+.auth a {
+  margin-left: 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Buttons */
+.btn {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-primary {
+  background: #0a66c2;
+  color: #fff;
+}
+
+.btn-ootline {
+  border: 10px solid #0a66c2;
+  color: #0a66c2;
+  background: transparent;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 10%;
+  flex-wrap: wrap;
+}
+
+.hero .text {
+  max-width: 500px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 16px;
+  color: #0a66c2;
+}
+
+.hero p {
+  margin-bottom: 24px;
+  font-size: 18px;
+}
+
+.hero .image img {
+  max-width: 400px;
+  border-radius: 12px;
+}
+
+/* Grid Section */
+.grid {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px 10%;
+  gap: 30px;
+}
+
+.grid article {
+  flex: 1;
+  text-align: center;
+}
+
+.grid img {
+  max-width: 100%;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+/* Footer */
+footer {
+  background: #f3f2ef;
+  text-align: center;
+  padding: 16px;
+  font-size: 14px;
+  color: #555;
+}

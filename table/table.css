@@ -1,0 +1,16 @@
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+th,td{
+    border: 1px solid#e61f1f;
+    text-align: center;
+    background-color: aqua;
+}
+th{
+    background-color: rebeccapurple;
+}
+caption{
+    position: sticky;
+    top: 0px;
+}

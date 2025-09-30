@@ -1,0 +1,115 @@
+.box1{
+    height: 60px;
+    width: 250px;
+    position:relative ;
+   /* background-color: blue;*/
+    border: 2px solid red;
+    animation-name: box-Animation;/*je keyframe la je nav asel te dyacha*/
+    animation-timing-function: ease-in-out;
+    animation-duration:6s ; /*duration time lagnar color change vhyla*/
+    animation-iteration-count:infinite;/*e.g 3 vela repeat honar process*/
+    border-radius: 20px;
+    animation-direction:alternate-reverse;/*right to left to right,*//*alternate=left-right-left*//*reverse=right to left*/
+    
+
+}
+
+@keyframes box-Animation {
+    0%{
+        left: 0px;
+        background-color: black;
+        /*transform: rotate(0deg);*/
+
+    }
+    50%{
+        background-color: red;
+        
+    }
+    75%{
+        background-color: rgb(47, 189, 197);
+       
+    }
+    100%{
+        left: 1230px;
+        background-color: rgb(22, 232, 15);
+        /* transform: rotate(280deg);*/
+
+    }
+
+    
+}
+
+.box2{
+
+    height: 60px;
+    width: 250px;
+    position:relative ;
+    top: 550px;
+   /* background-color: blue;*/
+    border: 2px solid red;
+    animation-name: box-Animation;/*je keyframe la je nav asel te dyacha*/
+    animation-timing-function: ease-in-out;
+    animation-duration:6s ; /*duration time lagnar color change vhyla*/
+    animation-iteration-count:infinite;/*e.g 3 vela repeat honar process*/
+    border-radius: 20px;
+    animation-direction:alternate;/*right to left to right,*//*alternate=left-right-left*//*reverse=right to left*/
+    
+
+}
+
+.circle{
+    height: 50px;
+    width: 50px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 550px;
+    left: 1300px;
+    animation-timing-function: linear;
+    animation-name:circle-Animation ;
+    animation-duration: 50s;
+}
+
+
+@keyframes circle-Animation {
+
+    0%{
+        top: 520px;
+        left: 50px;
+    }
+    7%{
+        top: 70px;
+        left: 600px;
+    }
+    12%{
+         top: 560px;
+        left: 1300px;
+    }
+     15%{
+         top: 400px;
+        left: 1460px;
+    }
+     20%{
+         top: 72px;
+        left: 1000px;
+    }
+     27%{
+        top: 540px;
+        left: 300px;
+    }
+    31%{
+        top: 350px;
+        left: 00px;
+    }
+    
+    
+
+
+}
+
+
+    
+
+
+
+

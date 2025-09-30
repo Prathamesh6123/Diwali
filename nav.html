@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width initial-scale=1.0">
+    <link rel="stylesheet" href="navigation.css">
+    <title>Document</title>
+   
+</head>
+<body>
+   <!-- 9-dot icon -->
+<div class="dot-grid" onclick="toggleMenu()">
+  <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+  <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+  <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+</div>
+
+<!-- App menu -->
+<div class="app-menu" id="appMenu">
+  <a href="https://mail.google.com" target="_blank">📧 Gmail</a>
+  <a href="https://www.youtube.com" target="_blank">📺 YouTube</a>
+  <a href="https://maps.google.com" target="_blank">🗺️ Maps</a>
+  <a href="https://drive.google.com" target="_blank">📁 Drive</a>
+  <a href="https://calendar.google.com" target="_blank">📅 Calendar</a>
+  <a href="https://photos.google.com" target="_blank">🖼️ Photos</a>
+  <a href="https://docs.google.com" target="_blank">📝 Docs</a>
+  <a href="https://sheets.google.com" target="_blank">📊 Sheets</a>
+  <a href="https://meet.google.com" target="_blank">🎥 Meet</a>
+</div>
+
+<script>
+  function toggleMenu() {
+    const menu = document.getElementById('appMenu');
+    menu.style.display = (menu.style.display === 'block') ? 'none' : 'block';
+  }
+</script>
+
+</body>
+</html>
