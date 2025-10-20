@@ -16,7 +16,7 @@ const questions = [
   },
   {
     question: "Inside which HTML element do we put the JavaScript?",
-    options: ["<script>", "<js>", "<javascript>", "<code>"],
+    options: ["script", "js", "javascript", "code"],
     answer: 0
   },
   {
@@ -41,7 +41,7 @@ const questions = [
   },
   {
     question: "Which HTML tag is used to display a picture on a webpage?",
-    options: ["<img>", "<image>", "<picture>", "<src>"],
+    options: ["img", "image", "picture", "src"],
     answer: 0
   },
   {

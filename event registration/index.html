@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SkillSprint 2025 Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>SkillSprint 2025</h1>
+    <p>Register for the event and showcase your skills!</p>
+  </header>
+
+  <form id="registrationForm">
+    <label>Full Name:</label>
+    <input type="text" id="name" required>
+
+    <label>Roll Number:</label>
+    <input type="text" id="rollno" required>
+
+    <label>Department:</label>
+    <select id="department" required>
+      <option value="">--Select Department--</option>
+      <option>Computer Engineering</option>
+      <option>Electronics & Telecommunication</option>
+      <option>Mechanical Engineering</option>
+      <option>Civil Engineering</option>
+      <option>Information Technology</option>
+      <option>Electrical Engineering</option>
+    </select>
+
+    <label>Event Type:</label>
+    <select id="eventType" required>
+      <option value="">--Select Event--</option>
+      <option>Inauguration</option>
+      <option>Placement Related</option>
+      <option>Function</option>
+      <option>Workshop</option>
+      <option>Seminar</option>
+    </select>
+
+    <label>Event Topic:</label>
+    <select id="topic" required>
+      <option value="">--Select Topic--</option>
+      <option>Cloud-Based Web Application</option>
+      <option>Artificial Intelligence & Machine Learning</option>
+      <option>Data Science & Analytics</option>
+      <option>Cybersecurity Innovations</option>
+      <option>Automation & RPA Tools</option>
+      <option>Business Process Optimization</option>
+    </select>
+
+    <label>Entry Time:</label>
+    <input type="time" id="entryTime" required>
+
+    <label>Exit Time:</label>
+    <input type="time" id="exitTime" required>
+
+    <button type="submit">Entry</button>
+    <button type="button" id="exitBtn">Exit</button>
+  </form>
+
+  <div id="confirmation" class="hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
