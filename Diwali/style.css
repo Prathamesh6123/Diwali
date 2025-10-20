@@ -1,0 +1,160 @@
+ /* body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle at center, #ffcc80, #ff6f00);
+  font-family: 'Segoe UI', sans-serif;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+  padding-top: 100px;
+  color: #fff;
+}
+
+h1 {
+  font-family: 'Georgia', Times, serif;
+
+  font-size: 3em;
+  animation: glow 2s infinite alternate;
+
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px #fff, 0 0 20px #ff4081; }
+  to { text-shadow: 0 0 20px #fff, 0 0 30px #ff4081; }
+}
+
+.diyas {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 50px;
+}
+
+.diya {
+  width: 60px;
+  height: 60px;
+  background: radial-gradient(circle, #ff5722, #e64a19);
+  border-radius: 50% 50% 0 0;
+  position: relative;
+  box-shadow: 0 0 20px #ff5722;
+  animation: flicker 1s infinite alternate;
+}
+
+.diya::after {
+  content: '';
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 30px;
+  background: radial-gradient(circle, #fff176, #fbc02d);
+  border-radius: 50%;
+  animation: flame 1s infinite alternate;
+}
+
+@keyframes flame {
+  from { transform: translateX(-50%) scale(1); opacity: 1; }
+  to { transform: translateX(-50%) scale(1.2); opacity: 0.8; }
+}
+
+@keyframes flicker {
+  from { box-shadow: 0 0 10px #ff5722; }
+  to { box-shadow: 0 0 30px #ff5722; }
+}
+
+.sparkles {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: url('https://i.imgur.com/3ZQ3Z3Z.png') repeat;
+  animation: sparkleMove 10s linear infinite;
+  opacity: 0.3;
+}
+
+@keyframes sparkleMove {
+  from { background-position: 0 0; }
+  to { background-position: 1000px 1000px; }
+}  */
+
+
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background-image: url(https://images.indianexpress.com/2021/11/fireworks-1953253_1920.jpg);
+  color: #fff;
+  font-family: 'Times New Roman', Times, serif;
+  overflow: hidden;
+}
+
+.diwali-container {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.blinking-text {
+  font-size: 150px;
+  animation: blink 1s infinite, colorChange 3s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+@keyframes colorChange {
+  0%   { color: rgb(239, 240, 241); }
+  25%  { color: orange; }
+  50%  { color: rgb(169, 133, 140); }
+  75%  { color: rgb(248, 18, 248); }
+  100% { color: gold; }
+}
+
+.crackers {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.blast {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  background-color: red;
+  border-radius: 50%;
+  animation: explode 1s infinite ease-in-out;
+}
+
+.blast:nth-child(2) {
+  left: 30%;
+  background-color: yellow;
+  animation-delay: 0.5s;
+}
+
+.blast:nth-child(3) {
+  left: 70%;
+  background-color: orange;
+  animation-delay: 1s;
+}
+
+@keyframes explode {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(-200px) scale(2);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 0;
+  }
+} 
+
